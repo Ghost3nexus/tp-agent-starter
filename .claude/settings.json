@@ -1,0 +1,17 @@
+{
+  "_comment": "SampleCo の実運用 settings.json から学習用に絞った最小構成。S6-S8 で詳細を学ぶ。",
+  "permissions": {
+    "allow": [
+      "Bash(git*)",
+      "Read(*)",
+      "Edit(*)",
+      "Write(*)"
+    ],
+    "deny": [
+      "Bash(rm -rf /:*)"
+    ]
+  },
+  "env": {
+    "TZ": "Asia/Tokyo"
+  }
+}

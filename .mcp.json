@@ -1,0 +1,10 @@
+{
+  "_comment": "SampleCo は実運用で 7 本以上の MCP を使っているが、学習用にはまず context7 だけ入れる。S6 以降で追加。",
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "env": {}
+    }
+  }
+}

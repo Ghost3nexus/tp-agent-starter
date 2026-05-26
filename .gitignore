@@ -1,0 +1,6 @@
+# Built artifacts
+編集ガイド/*.html
+編集ガイド/*.pdf
+output*.md
+.DS_Store
+node_modules/
